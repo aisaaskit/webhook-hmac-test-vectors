@@ -1,0 +1,23 @@
+{
+  "name": "webhook-hmac-test-vectors",
+  "version": "0.1.0",
+  "description": "Zero-dependency WebCrypto HMAC-SHA256 webhook signature verifiers and deterministic test vectors for Stripe, GitHub, Paddle, and Shopify (Cloudflare Workers, Node 20+, Deno, Bun).",
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    ".": "./src/verify.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "webhook",
+    "hmac",
+    "stripe",
+    "github",
+    "paddle",
+    "shopify",
+    "webcrypto",
+    "cloudflare-workers"
+  ]
+}
